@@ -15,6 +15,13 @@ Browse, preview, and download map releases on this auto-updating static site.
 
 ---
 
+## Join the Apex Maps Discord
+
+[**Join here**](https://discord.gg/aD4CZgnpEt). Apex Maps is NakedChick's Discord server for Halo: Custom Edition
+players, with new map announcements, live game server status, the Apex server browser, map requests, and help joining.
+
+---
+
 ## How map data works (no API rate-limit issues)
 
 The Maps page does **not** call the GitHub API from the browser. Instead:
