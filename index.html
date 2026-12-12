@@ -59,6 +59,21 @@ title: Home
     </p>
 </div>
 
+<h2><i class="fab fa-discord"></i> Join the Apex Maps Discord</h2>
+<div class="about-panel">
+    <p>
+        Apex Maps is NakedChick's Discord server for Halo: Custom Edition players. Inside you'll find new map
+        announcements, live status updates from the Apex game servers, and the Apex server browser, which downloads
+        missing maps and joins a game for you. You can also request maps, talk about them, report bugs, and get
+        help joining.
+    </p>
+    <div class="hero-actions">
+        <a class="btn" href="{{ site.links.discord }}" rel="noopener" target="_blank">
+            <i aria-hidden="true" class="fab fa-discord"></i> Join the Discord
+        </a>
+    </div>
+</div>
+
 <h2><i class="fas fa-star"></i> Latest Releases</h2>
 {% assign latest = all_releases | sort: 'published_at' | reverse | slice: 0, 3 %}
 {% if latest.size > 0 %}
