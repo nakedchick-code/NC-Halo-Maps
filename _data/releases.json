@@ -1,5 +1,28 @@
 [
   {
+    "id": 489252980,
+    "tag": "CE-Mass-Effect",
+    "name": "[CE] Mass Effect",
+    "body": "CE map Mass Effect",
+    "prerelease": false,
+    "published_at": "2026-12-19T16:35:39Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-Mass-Effect",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Mass-Effect/mass.effect.png",
+    "assets": [
+      {
+        "name": "mass_effect.7z",
+        "size": 43445906,
+        "size_human": "41 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Mass-Effect/mass_effect.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 487980566,
     "tag": "CE-Rojas-vs-Azules",
     "name": "[CE] Rojas vs Azules",
