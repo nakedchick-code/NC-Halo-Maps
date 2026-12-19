@@ -1,5 +1,28 @@
 [
   {
+    "id": 489262883,
+    "tag": "CE-Deathtrap",
+    "name": "[CE] Deathtrap",
+    "body": "CE Deathtrap",
+    "prerelease": false,
+    "published_at": "2026-12-19T16:48:24Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-Deathtrap",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Deathtrap/deathtrap.png",
+    "assets": [
+      {
+        "name": "deathtrap.7z",
+        "size": 61382358,
+        "size_human": "59 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Deathtrap/deathtrap.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 489252980,
     "tag": "CE-Mass-Effect",
     "name": "[CE] Mass Effect",
