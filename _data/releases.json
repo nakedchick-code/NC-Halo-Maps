@@ -1,5 +1,28 @@
 [
   {
+    "id": 490540295,
+    "tag": "CE-Xmas-Gulch",
+    "name": "[CE] Xmas-Gulch",
+    "body": "Merry Xmas from Bloodgulch!\r\nAll weapons and vehicles reskinned\r\nthrow Christmas presents and snowballs!",
+    "prerelease": false,
+    "published_at": "2026-12-21T00:28:55Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-Xmas-Gulch",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Xmas-Gulch/xmas.gulch.jpg",
+    "assets": [
+      {
+        "name": "xmas_gulch.7z",
+        "size": 41798144,
+        "size_human": "40 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Xmas-Gulch/xmas_gulch.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 490184213,
     "tag": "CE-Aqueduct-Final",
     "name": "[CE] Aqueduct-Final",
