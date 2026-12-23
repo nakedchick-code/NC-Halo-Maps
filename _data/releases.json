@@ -1,5 +1,28 @@
 [
   {
+    "id": 495125733,
+    "tag": "CE-Cascade",
+    "name": "[CE] Cascade",
+    "body": "CE custom map from Digsite",
+    "prerelease": false,
+    "published_at": "2026-12-23T19:36:27Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-Cascade",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Cascade/cascade.png",
+    "assets": [
+      {
+        "name": "cascade_dig.7z",
+        "size": 43740679,
+        "size_human": "42 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Cascade/cascade_dig.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 490540295,
     "tag": "CE-Xmas-Gulch",
     "name": "[CE] Xmas-Gulch",
