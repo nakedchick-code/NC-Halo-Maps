@@ -1,5 +1,28 @@
 [
   {
+    "id": 496634628,
+    "tag": "CE-DMT-Snow-Racing",
+    "name": "[CE] DMT-Snow-Racing",
+    "body": "CE Map for some Snow Boarding: race only!",
+    "prerelease": false,
+    "published_at": "2026-12-24T21:38:33Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-DMT-Snow-Racing",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-DMT-Snow-Racing/dmt.snow.png",
+    "assets": [
+      {
+        "name": "dmt_snow_racing.7z",
+        "size": 79661048,
+        "size_human": "76 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-DMT-Snow-Racing/dmt_snow_racing.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 495125733,
     "tag": "CE-Cascade",
     "name": "[CE] Cascade",
