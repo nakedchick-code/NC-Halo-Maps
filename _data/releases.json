@@ -11,7 +11,16 @@
       "CE"
     ],
     "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Bloodgorge/h2gorge.png",
-    "assets": []
+    "assets": [
+      {
+        "name": "h2_bloodgorge.rar",
+        "size": 47122653,
+        "size_human": "45 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Bloodgorge/h2_bloodgorge.rar",
+        "content_type": "application/x-compressed"
+      }
+    ]
   },
   {
     "id": 496634628,
