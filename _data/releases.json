@@ -1,5 +1,28 @@
 [
   {
+    "id": 503809742,
+    "tag": "CE-H2-Zombstone",
+    "name": "[CE] H2 Zombstone",
+    "body": "Halo CE map ported over from Halo 2...1 secret on map...good luck!",
+    "prerelease": false,
+    "published_at": "2026-12-30T11:12:14Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-H2-Zombstone",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Zombstone/zombstone.png",
+    "assets": [
+      {
+        "name": "h2_zombstone.rar",
+        "size": 39614295,
+        "size_human": "38 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Zombstone/h2_zombstone.rar",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 503050996,
     "tag": "CE-H2-Bloodgorge",
     "name": "[CE] H2 Bloodgorge",
