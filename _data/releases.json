@@ -11,16 +11,7 @@
       "CE"
     ],
     "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Apex-Canyon/apex.canyon.png",
-    "assets": [
-      {
-        "name": "apex_canyon.rar",
-        "size": 25894359,
-        "size_human": "25 MB",
-        "download_count": 0,
-        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Apex-Canyon/apex_canyon.rar",
-        "content_type": "application/x-compressed"
-      }
-    ]
+    "assets": []
   },
   {
     "id": 505798960,
