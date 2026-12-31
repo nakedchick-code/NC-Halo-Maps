@@ -1,5 +1,28 @@
 [
   {
+    "id": 505798960,
+    "tag": "CE-H2-Midship",
+    "name": "[CE] H2 Midship",
+    "body": "Halo CE map port from H2 Midship",
+    "prerelease": false,
+    "published_at": "2026-12-31T20:19:43Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-H2-Midship",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Midship/midship.png",
+    "assets": [
+      {
+        "name": "h2_midship.7z",
+        "size": 56735222,
+        "size_human": "54 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-H2-Midship/h2_midship.7z",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 503809742,
     "tag": "CE-H2-Zombstone",
     "name": "[CE] H2 Zombstone",
