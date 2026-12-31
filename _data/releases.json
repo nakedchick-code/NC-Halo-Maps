@@ -1,5 +1,28 @@
 [
   {
+    "id": 505914554,
+    "tag": "CE-Apex-Canyon",
+    "name": "[CE] Apex Canyon",
+    "body": "My very first stab at making my own map from scratch\r\nHalo CE Apex Canyon",
+    "prerelease": false,
+    "published_at": "2026-12-31T22:59:28Z",
+    "html_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/tag/CE-Apex-Canyon",
+    "games": [
+      "CE"
+    ],
+    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Apex-Canyon/apex.canyon.png",
+    "assets": [
+      {
+        "name": "apex_canyon.rar",
+        "size": 25894359,
+        "size_human": "25 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/CE-Apex-Canyon/apex_canyon.rar",
+        "content_type": "application/x-compressed"
+      }
+    ]
+  },
+  {
     "id": 505798960,
     "tag": "CE-H2-Midship",
     "name": "[CE] H2 Midship",
