@@ -1344,7 +1344,7 @@
     "games": [
       "PC"
     ],
-    "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/PC-SNOW-VALLEY/snow.valley.png",
+    "thumbnail": null,
     "assets": [
       {
         "name": "snow_valley_pc.rar",
