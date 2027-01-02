@@ -1345,7 +1345,16 @@
       "PC"
     ],
     "thumbnail": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/PC-SNOW-VALLEY/snow.valley.png",
-    "assets": []
+    "assets": [
+      {
+        "name": "snow_valley_pc.rar",
+        "size": 49428891,
+        "size_human": "47 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/nakedchick-code/NC-Halo-Maps/releases/download/PC-SNOW-VALLEY/snow_valley_pc.rar",
+        "content_type": "application/x-compressed"
+      }
+    ]
   },
   {
     "id": 394760479,
